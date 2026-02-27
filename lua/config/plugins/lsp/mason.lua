@@ -3,6 +3,7 @@ return {
     "williamboman/mason-lspconfig.nvim",
     opts = {
       -- list of servers for mason to install
+      automatic_installation = true,
       ensure_installed = {
         "ts_ls",
         "html",
@@ -40,9 +41,9 @@ return {
     opts = {
       ensure_installed = {
         "prettier", -- prettier formatter
-        "stylua", -- lua formatter
-        "isort", -- python formatter
-        "black", -- python formatter
+        "stylua",   -- lua formatter
+        "isort",    -- python formatter
+        "black",    -- python formatter
         "pylint",
         "eslint_d",
       },

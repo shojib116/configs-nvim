@@ -11,13 +11,15 @@ vim.keymap.set("n", "<space><space>x", "<cmd>source %<CR>")
 vim.keymap.set("n", "<space>x", ":.lua<CR>")
 vim.keymap.set("v", "<space>x", ":lua<CR>")
 
-vim.keymap.set("n", "<space>mf", ":lua MiniFiles.open()<CR>")
-vim.keymap.set("n", "<space>mc", ":lua MiniFiles.close()<CR>")
+vim.keymap.set("n", "<space>e", ":lua MiniFiles.open()<CR>")
 
 vim.keymap.set("n", "<CS-K>", ":lua vim.diagnostic.open_float()<CR>")
 
 vim.keymap.set("n", "<space>ng", ":Neogit<CR>")
 
+vim.keymap.set("i", "<C-u>", "<C-g>u<C-o>u", { noremap = true })
+vim.keymap.set("i", "<C-r>", "<C-g>u<C-o><C-r>", { noremap = true })
+vim.keymap.set("i", "<C-BS>", "<C-w>", { noremap = true })
 -- vim.api.nvim_create_autocmd('TextYankPost', {
 --   desc = 'Highlight when yanking (copying) text',
 --   group = vim.api.nvim_create_augroup('kickstart-highlight-yank', { clear = true }),
